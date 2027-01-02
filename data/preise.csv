@@ -233,3 +233,5 @@ abfrage_datum,hinflug,rueckflug,reisedauer_tage,preis_pro_person_eur,airline,anz
 2027-01-01 14:27:47,FRA,2027-07-22,2027-08-12,20,1030,EY,1,1 Zwischenstopp(e)
 2027-01-01 14:27:47,DUS,2027-04-03,2027-04-24,20,848,GQ,3,3 Zwischenstopp(e)
 2027-01-01 14:27:47,MUC,2027-04-05,2027-04-26,20,950,PC,3,3 Zwischenstopp(e)
+2027-01-02 12:57:59,FRA,2027-07-22,2027-08-12,20,1030,EY,1,1 Zwischenstopp(e)
+2027-01-02 12:57:59,DUS,2027-04-03,2027-04-24,20,848,GQ,3,3 Zwischenstopp(e)
